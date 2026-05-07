@@ -4,6 +4,6 @@ def get_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="root",   # <-- your MySQL password
-        database="aquadb"
+        password="root",
+        database="aqua_quality"
     )
